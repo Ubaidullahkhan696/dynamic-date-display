@@ -1,0 +1,78 @@
+// Dynamic Date Display
+
+//  This project is a simple dynamic date display application built using HTML, CSS, and JavaScript. It automatically shows the current month, day, date, and year based on the user’s system date.
+
+"""
+#----------------------------------------------------------
+
+✨ Features
+
+Automatically displays the current date
+
+Clean and minimal card-style UI
+
+Uses JavaScript Date object
+
+Responsive and lightweight design
+
+
+#----------------------------------------------------------
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Date handling and DOM manipulation
+
+#----------------------------------------------------------
+
+🚀 How It Works
+
+JavaScript creates a new Date object
+
+On page load, the current:
+
+Month (full name)
+
+Day (weekday)
+
+Date
+
+Year
+are extracted and displayed dynamically
+
+
+#----------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+
+#----------------------------------------------------------
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern browser
+
+The current date will be displayed automatically
+
+
+#----------------------------------------------------------
+
+📌 Use Cases
+
+Learning JavaScript Date object
+
+Practicing DOM manipulation
+
+Simple calendar or date widgets
+
+Beginner-friendly JavaScript 
+
+
+
+"""
